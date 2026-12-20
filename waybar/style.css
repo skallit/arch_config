@@ -1,16 +1,15 @@
 * {
-    font-size: 12px;
+  font-size: 12px;
 }
 
 window#waybar {
-    background-color: rgba(43, 48, 59, 0.5);
-    color: #ffffff;
+  background-color: rgba(43, 48, 59, 0.5);
+  color: #ffffff;
 }
 
-
 #workspaces button {
-    padding: 0 5px;
-    color: #ffffff;
+  padding: 0 5px;
+  color: #ffffff;
 }
 
 #clock,
@@ -22,7 +21,6 @@ window#waybar {
 #network,
 #pulseaudio,
 #tray,
-
 #mpd {
-    padding: 0 10px;
+  padding: 0 10px;
 }

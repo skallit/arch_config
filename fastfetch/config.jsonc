@@ -1,0 +1,30 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/logo.txt",
+    "color": { "1": "#E60026", "2": "#4A4A4A" },
+  },
+  "display": {
+    "separator": " ❯ ",
+    "color": {
+      "keys": "#E60026",
+      "title": "#FF1E42",
+      "separator": "#555555",
+      "output": "#E5E5E5",
+    },
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "wm",
+    "terminal",
+    "cpu",
+    "gpu",
+    "memory",
+  ],
+}

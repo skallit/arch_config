@@ -1,13 +1,34 @@
 {
-  "editor.fontFamily": "'Droid Sans Mono', 'monospace', 'FiraCode Nerd Font'",
+  "editor.fontFamily": "'Droid Sans Mono', 'monospace', 'FiraCode Nerd Font','JetBrainsMono Nerd Font'",
   "vscord.app.name": "VSCodium",
   "vscord.status.idle.timeout": 3600,
   "vscord.status.problems.enabled": false,
   "vscord.status.state.text.editing": "Working on {file_name}{file_extension}",
-  "workbench.colorTheme": "91d0931d-3e1d-4101-b923-278ce264f0f5",
+  "workbench.colorTheme": "1f9697bd-aec1-49ff-bdb4-c37ef8ace62b",
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "notebook.defaultFormatter": "esbenp.prettier-vscode",
   "workbench.iconTheme": "material-icon-theme",
   "js/ts.updateImportsOnFileMove.enabled": "always",
+  "background.enabled": true,
+  "background.fullscreen": {
+    "images": [
+      "/home/skallit/.config/VSCodium/User/asset/vscodeSoulEaterBG.png"
+    ],
+    "opacity": 0.4,
+    "size": "80%",
+    "position": "right",
+    "styles": [],
+    "interval": 0,
+    "random": false
+  },
+  "background.sidebar": {
+    "images": ["/home/skallit/.config/VSCodium/User/asset/deathLogo.png"],
+    "opacity": 1,
+    "size": "70%",
+    "position": "center",
+    "styles": [],
+    "interval": 0,
+    "random": false
+  }
 }

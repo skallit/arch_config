@@ -6,7 +6,9 @@
 !/VSCodium/User
 /VSCodium/User/*
 !/VSCodium/User/settings.json
+!/VSCodium/User/asset
 !/waybar
 !/wofi
 !/starship.toml
 !/kitty
+!fastfetch

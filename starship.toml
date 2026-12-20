@@ -1,55 +1,127 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
 format = """
-[███](#a3aed2)\
-[ 󰣇 ](bg:#a3aed2 fg:#090c0c)\
-[\uE0B0](bg:#769ff0 fg:#a3aed2)\
+[░▒▓](crimson_bright)\
+$os\
+[](bg:crimson_main fg:crimson_bright)\
 $directory\
-[\uE0B0](fg:#769ff0 bg:#394260)\
+[](fg:crimson_main bg:noir_rouge)\
 $git_branch\
 $git_status\
-[\uE0B0](fg:#394260 bg:#212736)\
+[](fg:noir_rouge bg:noir_charbon)\
 $nodejs\
+$bun\
 $rust\
 $golang\
 $php\
-[\uE0B0](fg:#212736 bg:#1d2230)\
+[](fg:noir_charbon bg:noir_profond)\
 $time\
-[\uE0B0 ](fg:#1d2230)\
+[ ](fg:noir_profond)\
 \n$character"""
 
+# Use the color palette
+palette = "crimson_noir"
+
+# Define Red & Black color palette
+[palettes.crimson_noir]
+noir_profond = "#0b090a"
+noir_charbon = "#161113"
+noir_rouge = "#2a1218"
+crimson_main = "#9f1239"
+crimson_bright = "#e11d48"
+rouge_texte = "#fb7185"
+blanc_casse = "#fff1f2"
+
 [directory]
-style = "fg:#e3e5e5 bg:#769ff0"
+style = "fg:blanc_casse bg:crimson_main bold"
 format = "[ $path ]($style)"
 truncation_length = 3
 truncation_symbol = "…/"
 
 [directory.substitutions]
 "Documents" = "󰈙 "
-"Téléchargements" = " "
-"Musique" = " "
-"Images" = " "
-".config" = " "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
 
 [git_branch]
 symbol = ""
-style = "bg:#394260"
-format = '[[ $symbol $branch ](fg:#769ff0 bg:#394260)]($style)'
+style = "bg:noir_rouge"
+format = '[[ $symbol $branch ](fg:rouge_texte bg:noir_rouge)]($style)'
 
 [git_status]
-style = "bg:#394260"
-format = '[[($all_status$ahead_behind )](fg:#769ff0 bg:#394260)]($style)'
+style = "bg:noir_rouge"
+format = '[[($all_status$ahead_behind )](fg:rouge_texte bg:noir_rouge)]($style)'
+
+[jj_bookmark]
+symbol = ""
+style = "bg:noir_rouge"
+format = '[[ $symbol $bookmark(@$remote)$diverged( \\(+$overflow_count others\\)) ](fg:rouge_texte bg:noir_rouge)]($style)'
+
+[jj_status]
+style = "bg:noir_rouge"
+format = '[[($all )](fg:rouge_texte bg:noir_rouge)]($style)'
 
 [nodejs]
 symbol = ""
-style = "bg:#212736"
-format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+style = "bg:noir_charbon"
+format = '[[ $symbol ($version) ](fg:rouge_texte bg:noir_charbon)]($style)'
+
+[bun]
+symbol = ""
+style = "bg:noir_charbon"
+format = '[[ $symbol ($version) ](fg:rouge_texte bg:noir_charbon)]($style)'
 
 [rust]
 symbol = ""
-style = "bg:#212736"
-format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+style = "bg:noir_charbon"
+format = '[[ $symbol ($version) ](fg:rouge_texte bg:noir_charbon)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:noir_charbon"
+format = '[[ $symbol ($version) ](fg:rouge_texte bg:noir_charbon)]($style)'
+
+[php]
+symbol = ""
+style = "bg:noir_charbon"
+format = '[[ $symbol ($version) ](fg:rouge_texte bg:noir_charbon)]($style)'
 
 [time]
 disabled = false
 time_format = "%R" # Hour:Minute Format
-style = "bg:#1d2230"
-format = '[[  $time ](fg:#a0a9cb bg:#1d2230)]($style)'
+style = "bg:noir_profond"
+format = '[[  $time ](fg:rouge_texte bg:noir_profond)]($style)'
+
+[os]
+style = "bg:crimson_bright fg:noir_profond bold"
+format = "[ $symbol ]($style)"
+disabled = false
+
+[os.symbols]
+Windows = "󰍲"
+Ubuntu = "󰕈"
+SUSE = ""
+Raspbian = "󰐿"
+Mint = "󰣭"
+Macos = "󰀵"
+Manjaro = ""
+Linux = "󰌽"
+Gentoo = "󰣨"
+Fedora = "󰣛"
+Alpine = ""
+Amazon = ""
+Android = ""
+AOSC = ""
+Arch = "󰣇"
+Artix = "󰣇"
+EndeavourOS = ""
+CentOS = ""
+Debian = "󰣚"
+Redhat = "󱄛"
+RedHatEnterprise = "󱄛"
+Pop = ""
+
+[character]
+success_symbol = "[❯](bold crimson_bright)"
+error_symbol = "[❯](bold crimson_main)"
