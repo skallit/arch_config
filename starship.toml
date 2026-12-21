@@ -1,7 +1,6 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 format = """
-[░▒▓](crimson_bright)\
 $os\
 [](bg:crimson_main fg:crimson_bright)\
 $directory\

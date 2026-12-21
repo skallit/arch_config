@@ -33,6 +33,7 @@ local terminal    = "kitty"
 hl.on("hyprland.start", function () 
 hl.exec_cmd(terminal)
   hl.exec_cmd("nm-applet")
+  hl.exec_cmd("systemctl --user start hyprpolkitagent")
   hl.exec_cmd("waybar & hyprpaper & discord")
 end)
 
@@ -44,7 +45,8 @@ end)
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
 
 hl.env("XCURSOR_SIZE", "24")
-hl.env("HYPRCURSOR_SIZE", "24")
+-- hl.env("HYPRCURSOR_THEME", "MyCursor")
+hl.env("HYPRCURSOR_SIZE", "60")
 
 
 -----------------------
@@ -113,4 +115,4 @@ hl.device({
 })
 
 -- Just push a notification
-hl.notification.create({ text = "Config is saved", timeout = 2000, icon = "info", font_size = 20 })
+hl.notification.create({ text = "Config is saved", timeout = 2000, icon = "info", font_size = 20, color = "rgb(FF0000)" })
