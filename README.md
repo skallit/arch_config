@@ -15,6 +15,7 @@
 - wofi
 - vscodium
 - starship
+- vesktop
 
 ### Application requirement
 

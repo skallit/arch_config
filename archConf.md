@@ -13,7 +13,6 @@ bluez-deprecated-tools
 bluez-utils
 brightnessctl
 cilium-cli
-discord
 docker
 docker-buildx
 docker-compose
@@ -89,6 +88,7 @@ ttf-dejavu
 ttf-input-nerd
 ttf-jetbrains-mono-nerd
 uwsm
+vesktop
 visual-studio-code-bin
 vscodium-bin
 vulkan-radeon

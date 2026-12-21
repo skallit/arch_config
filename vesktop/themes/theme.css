@@ -1,0 +1,124 @@
+/**
+ * @name SoulEaterRedAndBlack
+ * @author skallit
+ * @description Red and Black soul eater discord theme
+ * @version 0.0.1
+ * @website https://github.com/skallit
+ */
+
+:root {
+  --rn-opacity: 0.6;
+  --rn-panel-opacity: 0.3;
+
+  --rn-red: #e11d48;
+  --rn-red-hover: #9f1239;
+  --rn-red-soft: rgba(159, 18, 57, 0.28);
+  --rn-black: rgba(11, 9, 10, var(--rn-panel-opacity));
+  --rn-bg: rgba(11, 9, 10, var(--rn-panel-opacity));
+  --rn-surface: rgba(22, 17, 19, var(--rn-panel-opacity));
+  --rn-raised: rgba(42, 18, 24, 0.75);
+  --rn-border: #2a1218;
+  --rn-text: #fff1f2;
+  --rn-muted: rgba(255, 241, 242, 0.62);
+}
+
+.theme-dark,
+.theme-darker,
+.theme-midnight,
+.theme-light,
+.visual-refresh {
+  --background-base-lowest: var(--rn-black) !important;
+  --background-base-lower: var(--rn-bg) !important;
+  --background-base-low: var(--rn-surface) !important;
+  --background-surface-high: #161113 !important;
+  --background-surface-higher: #161113 !important;
+  --background-surface-highest: #2a1218 !important;
+  --chat-background-default: var(--rn-surface) !important;
+
+  --background-primary: var(--rn-bg) !important;
+  --background-secondary: var(--rn-surface) !important;
+  --background-secondary-alt: var(--rn-black) !important;
+  --background-tertiary: var(--rn-black) !important;
+  --background-floating: #161113 !important;
+  --channeltextarea-background: var(--rn-raised) !important;
+
+  --brand-500: var(--rn-red) !important;
+  --brand-560: var(--rn-red-hover) !important;
+  --brand-600: var(--rn-red-hover) !important;
+  --brand-experiment: var(--rn-red) !important;
+  --background-brand: var(--rn-red) !important;
+  --control-brand-foreground: #fb7185 !important;
+  --control-primary-background-default: var(--rn-red) !important;
+  --control-primary-background-hover: var(--rn-red-hover) !important;
+  --control-primary-background-active: #2a1218 !important;
+  --text-brand: #fb7185 !important;
+  --text-link: #fb7185 !important;
+  --mention-foreground: #fb7185 !important;
+  --mention-background: var(--rn-red-soft) !important;
+
+  --text-default: var(--rn-text) !important;
+  --text-normal: var(--rn-text) !important;
+  --text-muted: var(--rn-muted) !important;
+  --channels-default: var(--rn-muted) !important;
+  --header-primary: #fff1f2 !important;
+  --header-secondary: var(--rn-muted) !important;
+
+  --background-modifier-hover: var(--rn-red-soft) !important;
+  --background-modifier-selected: rgba(159, 18, 57, 0.45) !important;
+  --background-mod-subtle: var(--rn-red-soft) !important;
+  --border-subtle: var(--rn-border) !important;
+  --border-muted: var(--rn-border) !important;
+  --scrollbar-thin-thumb: var(--rn-red-hover) !important;
+  --scrollbar-auto-thumb: var(--rn-red-hover) !important;
+  --scrollbar-auto-track: transparent !important;
+}
+
+[class*="modeSelected"] [class*="link"] {
+  box-shadow: inset 3px 0 0 var(--rn-red);
+}
+
+[class*="channelTextArea"] [class*="scrollableContainer"] {
+  border: 1px solid var(--rn-border);
+}
+[class*="channelTextArea"]:focus-within [class*="scrollableContainer"] {
+  border-color: var(--rn-red);
+}
+
+::selection {
+  background: var(--rn-red);
+  color: #fff1f2;
+}
+
+html,
+body {
+  background: transparent !important;
+}
+#app-mount {
+  background: rgba(11, 9, 10, var(--rn-opacity)) !important;
+}
+#app-mount [class*="appMount"],
+#app-mount [class*="bg__"],
+#app-mount [class*="app_"],
+#app-mount [class*="layers_"],
+#app-mount [class*="layer_"] {
+  background: transparent !important;
+}
+
+#app-mount [class*="layer_"] + [class*="layer_"] {
+  background: #0b090a !important;
+}
+
+/* Logo */
+[data-list-item-id="guildsnav___home"] {
+  position: relative;
+}
+[data-list-item-id="guildsnav___home"] svg {
+  visibility: hidden;
+}
+[data-list-item-id="guildsnav___home"]::after {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  background: url("vencord:///themes/soul-logo.png") center / contain no-repeat;
+  pointer-events: none;
+}
