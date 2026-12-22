@@ -61,6 +61,7 @@ noto-fonts-cjk
 noto-fonts-emoji
 noto-fonts-extra
 npm
+nwg-look
 openssh
 os-prober
 otf-commit-mono-nerd
